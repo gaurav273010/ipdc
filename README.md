@@ -43,6 +43,7 @@ enter the information asked by the program and check the output  in the python s
  |
  |___main.py
  |___README.md
+ |___output.png
 
  ## AUTHOR 
   **GAURAV VERMA**

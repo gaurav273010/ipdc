@@ -8,7 +8,7 @@
    the project is made to understand the basic concept of python such as input ,output,variables,data types,type casting,operators,typr()and id()function.
    
 ## output
-  ![program output](output.png)
+  ![Program Output](output.png)
 
 ## features
 

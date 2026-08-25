@@ -5,7 +5,7 @@
    this is a simple python project that collects personal information from the users.
    the program takes the user's name,age,height,and favourite number and displays the collected information.
 
-   the project is made to understand the basic concept of python such as input ,output,variables,data types,type casting,operators,typr()and id()function.
+   the project is made to understand the basic concept of python such as input ,output,variables,data types,operators,type()and id()function.
    
 ## output
   ![Program Output](output.png)

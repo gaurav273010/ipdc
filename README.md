@@ -38,12 +38,17 @@ Step 2:  Run the program
 open the python file in IDLE and press F5 or select Run -> Run module.
 
 enter the information asked by the program and check the output  in the python shell.
+```bash
+python main.py
+```
 
 ## Project structure 
+```text
  |
  |___main.py
  |___README.md
  |___output.png
+ ```
 
  ## AUTHOR 
   **GAURAV VERMA**
